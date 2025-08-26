@@ -1,0 +1,9 @@
+body {
+  font-family: sans-serif;
+  padding-left: 100px;
+  background-color: red;
+}
+
+h1 {
+    color: rgba(255,0,0,255)
+}
